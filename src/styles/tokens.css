@@ -1,0 +1,115 @@
+:root {
+  /* Palette */
+  --c-bg-0: #1a1030;
+  --c-bg-1: #2a1a4a;
+  --c-surface: rgba(255, 255, 255, 0.06);
+  --c-surface-strong: rgba(255, 255, 255, 0.12);
+  --c-border: rgba(255, 255, 255, 0.14);
+  --c-text: #f5f0ff;
+  --c-text-dim: #b9adda;
+  --c-text-faint: #8b7fb0;
+
+  --c-accent: #b072ff;
+  --c-accent-2: #ff8ac0;
+  --c-good: #38d39f;
+  --c-warn: #ffb454;
+  --c-bad: #ff6b6b;
+  --c-info: #56ccf2;
+
+  /* Table wood */
+  --c-wood-0: #a0673a;
+  --c-wood-1: #6e4226;
+
+  /* Spacing scale */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  --shadow-1: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-2: 0 8px 28px rgba(0, 0, 0, 0.4);
+
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font);
+  color: var(--c-text);
+  background: radial-gradient(1200px 800px at 20% -10%, var(--c-bg-1), var(--c-bg-0));
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Reusable primitives */
+.panel {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(10px);
+}
+
+.btn {
+  border: 1px solid var(--c-border);
+  background: var(--c-surface-strong);
+  color: var(--c-text);
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+.btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.2);
+}
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--c-accent), var(--c-accent-2));
+  border-color: transparent;
+  color: #1a1030;
+}
+.btn-primary:hover:not(:disabled) {
+  filter: brightness(1.08);
+  background: linear-gradient(135deg, var(--c-accent), var(--c-accent-2));
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--c-surface-strong);
+  border: 1px solid var(--c-border);
+}

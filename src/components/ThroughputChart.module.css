@@ -1,0 +1,77 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--c-text-dim);
+  font-weight: 600;
+}
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 10px;
+  color: var(--c-text-faint);
+}
+.dotThr,
+.dotQue {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  display: inline-block;
+  margin-left: 6px;
+  margin-right: 2px;
+}
+.dotThr {
+  background: var(--c-good);
+}
+.dotQue {
+  background: var(--c-info);
+}
+
+.svg {
+  width: 100%;
+  height: 90px;
+  display: block;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: var(--radius-sm);
+}
+.axis {
+  stroke: var(--c-border);
+  stroke-width: 1;
+}
+.thr {
+  fill: none;
+  stroke: var(--c-good);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+.que {
+  fill: none;
+  stroke: var(--c-info);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  opacity: 0.8;
+}
+.placeholder {
+  fill: var(--c-text-faint);
+  font-size: 9px;
+  text-anchor: middle;
+}
+.scale {
+  font-size: 10px;
+  color: var(--c-text-faint);
+  text-align: right;
+  font-family: var(--mono);
+}

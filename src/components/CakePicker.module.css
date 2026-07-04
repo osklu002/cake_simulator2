@@ -1,0 +1,78 @@
+.picker {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 190px;
+  padding: var(--sp-3);
+  background: #241640;
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-2);
+  z-index: 100;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--c-text-dim);
+  margin-bottom: var(--sp-2);
+}
+
+.close {
+  background: none;
+  border: none;
+  color: var(--c-text-dim);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 4px;
+}
+.close:hover {
+  color: var(--c-text);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-2);
+}
+
+.cake {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 2px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--c-border);
+  background: var(--c-surface);
+  color: var(--c-text-dim);
+  cursor: pointer;
+  transition: all 0.12s ease;
+}
+.cake:hover:not(:disabled) {
+  background: var(--c-surface-strong);
+}
+.cake[data-on] {
+  border-color: var(--c-accent);
+  background: rgba(176, 114, 255, 0.22);
+  color: var(--c-text);
+}
+.full {
+  font-size: 12px;
+  color: var(--c-text-faint);
+  text-align: center;
+  padding: var(--sp-2) 0;
+}
+
+.emoji {
+  font-size: 20px;
+}
+.name {
+  font-size: 9px;
+  font-weight: 600;
+}
